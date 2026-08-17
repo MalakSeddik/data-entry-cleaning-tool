@@ -1,0 +1,15 @@
+DATA CLEANING REPORT
+=====================
+Raw rows loaded:          248
+Duplicate rows removed:   28
+Final unique rows:        220
+
+Field-level fixes:
+  - Dates standardized to YYYY-MM-DD: 248 / 248 (0 unparseable)
+  - Country names standardized: 15 raw variants -> 4 standard values
+  - Phone numbers stripped to digits-only: 237 / 248
+  - Invalid emails flagged: 24
+
+Rows flagged as 'needs_review' in final output: 38
+  (these have an invalid email, missing phone, missing purchase amount,
+   or an unparseable date — kept in the file, not deleted, for manual follow-up)

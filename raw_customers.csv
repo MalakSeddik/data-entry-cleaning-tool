@@ -1,0 +1,249 @@
+customer_id,full_name,email,phone,country,signup_date,purchase_amount
+C1161,Jaclyn Griffin,scott43@example.com,0169-380-6868,United Kingdom,26-04-2025,715.36
+C1139,Dr. Bonnie Valencia,rdiaz@example.org,0143-006-8486,DE,2025.11.29,678.39
+C1131,Angie Grimes,rowejoel@example.net,(0123) 3095849,uk,5/22/2025,140.02
+C1031,Mr. David Ramirez,angela83@example.org,0177-014-3634,DE,5/7/2024,105.13
+C1076,Andrew Gonzalez,stewartkyle@example.com,  01505415667  ,EGYPT,5-Aug-26,469.47
+C1172,Stephanie Pena,michaelgarner@@example.com,+20 171 709 9917,us,11/19/2024,422.8
+C1072,James Hughes,brooksanthony@example.org,(0172) 7790104,U.S.A.,2026.02.21,634.17
+C1170,Brian Brown,danielle44@example.net,(0109) 6520744,U.S.A.,10/4/2025,507.68
+C1135,Elizabeth Baxter,CLARENCE54@EXAMPLE.ORG,  01611037129  ,DE,2024.09.27,732.8
+C1196,Jose Townsend,stucker@example.net,0101-336-1386,DE,3/14/2024,821.95
+C1073,Chase Bentley,srodriguez@example.org,0111-798-0893,us,7/12/2024,492.38
+C1032,Jackie Tran,ronald85@example.com,+20 135 182 3374,us,25-09-2025,42.44
+C1042,Richard Perry,lori44@example.net,0155-886-7533,uk,13-May-25,400.73
+C1083,Kelly Torres,marcusfletcher@example.com,  01424981829  ,USA,2026.06.20,696.54
+C1158,  amanda smith  ,stephanie15@example.org,  01997062962  ,U.K.,16-04-2026,864.67
+C1171,Jennifer Doyle,matthewreeves at example.net,(0182) 4172482,DE,24-Mar-25,227.2
+C1138,Danielle Burke,kimberly04@example.org,0176-137-9180,Germany,6/3/2025,166.86
+C1210,Lawrence Ruiz,ajackson@example.net,0157-991-3662,EG,20-Jan-24,503.77
+C1195,Travis Montgomery,wbarajas@example.net,01305616484,UK,2023.08.26,333.95
+C1124,Jorge Stone,seanmyers@example.net,0146-112-5457,DE,23-May-25,264.12
+C1137,Matthew Alexander, courtneyhernandez@example.com ,+20 119 656 5234,UK,6/22/2025,694.93
+C1111,Maria Henry, jessicabell@example.org ,  01010062312  ,U.S.A.,10/14/2025,571.6
+C1189,Taylor Chen,jasonklein@example.net,+20 115 879 9684,USA,29-08-2024,379.01
+C1080,Cody Holmes,greenjorge@example.com,0117-271-5518,uk,8-Apr-24,113.68
+C1005,Peter Callahan Jr.,laurahenderson@example.org,+20 118 451 4627,DE,2024.10.11,150.58
+C1176,Linda Morgan,matthewvalenzuela@example.com,+20 123 098 2150,U.K.,16-11-2025,
+C1049,Holly Shaw,maria47@example.com,+20 136 851 6048,United States,11/12/2025,376.31
+C1168,Deanna Rivas,MITCHELLPAUL@EXAMPLE.ORG,01680072290,EG,3/9/2026,264.26
+C1021,Rebecca Moyer,donnacampbell@example.net,01320037917,Egypt,10/7/2025,153.85
+C1079,Austin Osborne,michael90 at example.net,01928565431,germany,2/1/2024,172.89
+C1143,James Hernandez,tranrobin@example.net,+20 141 951 8023,UK,4-Aug-25,52.66
+C1104,Christopher Lopez,johnsondonna@example.net,(0190) 7903067,U.S.A.,12/3/2025,882.93
+C1040,Isaiah Avila,nwolf@example.com,(0193) 2480861,UK,2025.04.09,458.87
+C1056,Ashley Pena,russellbeasley@example.com,01654527111,U.S.A.,8/22/2024,522.92
+C1146,Thomas Merritt,xhaynes@example.com,01619906234,EGYPT,20-Jul-26,576.86
+C1027,Sandra King,ruizkaitlyn@example.org,0133-092-3271,EGYPT,8/16/2026,242.35
+C1120,Manuel Brock,scott69 at example.org,(0154) 7935646,egypt,11-Jul-24,597.44
+C1162,Taylor Armstrong,thomasmiller@example.net,+20 133 206 1632,U.K.,24-Sep-23,724.28
+C1217,Kyle Black,christinacraig@example.com,0156-693-8011,DE,5-May-24,417.44
+C1143,James Hernandez,tranrobin@example.net,+20 141 951 8023,UK,4-Aug-25,52.66
+C1215,Patricia Sanders,melissahopkins@@example.net,(0158) 9026012,uk,4/24/2024,508.46
+C1132,Erica Padilla,ashley81 at example.org,(0132) 5367294,germany,7/7/2026,472.86
+C1180,Robert Sawyer,michael56@example.net,01579415521,USA,12/22/2023,435
+C1006,Nathan Cortez,williamrodriguez@example.net,0180-957-0154,us,9-Jul-24,246.6
+C1028,Claudia Lyons,gary91@example.org,0166-319-3149,UK,7/9/2026,272.94
+C1012,Sarah Moore,yorkcasey@example.org,  01990916998  ,egypt,8/26/2025,550.03
+C1096,Parker Jefferson,gentrygregory@example.org,01004991547,United Kingdom,6/5/2026,
+C1067,Brandon Gregory,johnathan92@example.com,0191-486-5281,Germany,11/14/2023,518.79
+C1209,Christopher Whitaker,sanchezdavid@example.net,0142-869-9041,U.S.A.,9-Feb-24,169.57
+C1101,Carmen Bond,nwilson@example.net,0128-679-0874,USA,17-May-25,818.9
+C1114,Michele Miller,VNEWMAN@EXAMPLE.NET,(0197) 4014890,egypt,23-07-2026,502.95
+C1015,Christina Walters,william40@example.org,(0142) 7868011,uk,12/7/2025,836.38
+C1117,Elizabeth Wright,millereric@example.net,(0110) 4754121,egypt,12/23/2025,166.47
+C1122,Jessica Carter,fuenteslaura at example.com,01661797968,United Kingdom,23-08-2025,688.92
+C1194,  katherine armstrong  ,CHARLES58@EXAMPLE.ORG,0186-153-3555,U.K.,6/30/2026,651.98
+C1048,Heather Fields,erica21@example.net,  01214562328  ,uk,7/25/2025,643.62
+C1029,Rebecca Knight,reedross@example.com,(0165) 7262849,U.S.A.,2023.10.31,546.32
+C1103,Victor Baxter, desireebailey@example.org ,(0104) 7868633,DE,8/9/2026,
+C1025,Pamela James,benderkenneth@example.com,(0173) 4670656,Egypt,9-Mar-26,593.35
+C1193,Michael Moore,SARAHCARLSON@EXAMPLE.NET,,EGYPT,21-06-2025,432.32
+C1202,Joshua Roberts,kingjames@example.net,(0149) 1357759,germany,1/31/2025,616.04
+C1070,Douglas Reyes,mburch@example.net,+20 118 141 2478,uk,2024.01.15,513.92
+C1148,John Phelps,mooregina at example.net,+20 135 680 4420,EG,18-Sep-25,43.96
+C1017,Vanessa Cochran,vjohnson at example.com,0160-733-7543,Egypt,2025.12.21,68.42
+C1059,Patrick Bonilla,reesejason@example.com,(0191) 0229014,DE,26-12-2024,394.76
+C1063,Seth Reese,masonjackson@example.net,(0112) 4329212,germany,7/11/2025,88.28
+C1200,Sharon Wong,spencerangela@example.org,,germany,10/1/2023,672.5
+C1105,Daniel Shields,taylorvictoria@example.org,,Germany,27-01-2026,579.33
+C1016,Melissa Hernandez,davenportbrandi@example.org,0133-158-6923,Germany,30-11-2024,206.1
+C1069,Christopher Schwartz,jenniferwilliams@example.com,0138-347-3597,USA,8/27/2025,689.18
+C1107,Elijah White,oallen@example.com,+20 168 826 3435,United Kingdom,13-03-2026,488.49
+C1167,Danielle Bryant,janet45@example.com,(0197) 2798552,UK,2/20/2025,77.69
+C1062,Shannon Johnston,amckinney@example.com,01516136968,UK,12/21/2023,853.52
+C1113,Corey Fox,joseph61@example.com,01101666870,egypt,3-Jul-26,284.71
+C1085,Michael Moore,nwashington@example.com,01588153714,us,11/6/2025,771.13
+C1110,Jason Hart,joycesmith at example.net,+20 136 937 8547,germany,6-Jun-26,619.06
+C1211,Dale Heath,mserrano@example.org,,USA,2024.02.27,342.57
+C1194,  katherine armstrong  ,charles58@example.org,0186-153-3555,U.K.,6/30/2026,651.98
+C1115,Samuel Smith,brendagoodwin@example.net,  01968562185  ,DE,2/1/2026,871.72
+C1218,Molly Hansen,michael43@example.net,01268181845,Egypt,7/7/2026,850.94
+C1121,Timothy Gonzalez,erinpierce@example.net,,egypt,1/3/2025,440.54
+C1144,Vicki Finley,wileymichelle@example.com,0194-937-5973,United Kingdom,9/8/2024,39.28
+C1140,James Davidson,joshuacollins@example.net,01146303161,U.S.A.,5/22/2026,886.07
+C1197,Teresa Burgess,andrewlove@example.org,+20 193 466 7665,EG,11/20/2023,634.87
+C1130,Dylan Norman,hdunn@example.net,+20 136 134 0745,EG,20-Dec-23,524.39
+C1210,Lawrence Ruiz,AJACKSON@EXAMPLE.NET,0157-991-3662,EG,20-Jan-24,503.77
+C1179,Joshua Lozano,ARIVERA@EXAMPLE.ORG,+20 181 143 7447,DE,2025.08.22,718.1
+C1153,Theresa Johnston,lkelly@example.org,+20 199 293 7842,DE,2-May-24,333.78
+C1214,Christopher Pearson,jose86@example.net,01872588744,U.K.,2024.09.20,326.88
+C1141,Lee Parker, davidzimmerman@example.net ,+20 125 241 0564,United States,2023.08.29,51.7
+C1050,Jacob Curry,brenda51@example.net,01317461200,EG,29-Apr-24,10.28
+C1061,Daniel Taylor,keith10@example.com,(0188) 5160607,germany,11/12/2025,447.4
+C1086,Charles Williams,alin@example.org,+20 127 877 4701,us,7/7/2026,117.99
+C1153,Theresa Johnston,lkelly@example.org,+20 199 293 7842,DE,2-May-24,333.78
+C1204,Lawrence Wilkinson,patriciagonzalez@example.net,+20 199 693 0848,germany,14-04-2026,
+C1053,Daniel Kane,kim90@example.com,01102053950,United Kingdom,14-Mar-26,297.53
+C1177,Martin Wise,wheelerbrandon@example.org,(0161) 8472304,Germany,8/2/2025,804.35
+C1098,Michael Lopez,thomasboyle@example.org,+20 199 045 3017,uk,2024.05.28,673.17
+C1016,Melissa Hernandez,davenportbrandi@example.org,0133-158-6923,Germany,30-11-2024,206.1
+C1099,Jared Shaw,hannah45@example.net,+20 156 878 3391,DE,2024.04.15,85.82
+C1109,Nicole Rocha,randyallen@example.com,  01458771753  ,EG,12/13/2025,203.29
+C1136,Michael Smith,lisa62@example.com,01542622189,egypt,2023.11.02,166.34
+C1100,Kelsey Cox,brownamy@example.net,,DE,2024.03.25,101.97
+C1053,Daniel Kane,KIM90@EXAMPLE.COM,01102053950,United Kingdom,14-Mar-26,297.53
+C1038,Michael Valencia,keyemily@example.com,  01296717565  ,EG,2025.05.09,657.05
+C1000,Allison Hill,donaldgarcia@example.net,  01133890838  ,egypt,20-04-2026,204.77
+C1155,Gabrielle Morris,jessicakim@example.net,+20 139 264 4220,Germany,2026.07.04,555.29
+C1142,Deborah Proctor,CRAWFORDWILLIAM@EXAMPLE.ORG,+20 191 380 0030,EGYPT,2025.02.14,407.14
+C1044,Matthew Moore,qharrington@example.com,01578091343,EG,30-Jun-25,798.09
+C1039,Brian Martin,ssteele@@example.net,0151-680-8760,EG,6/17/2026,470.33
+C1198,Michael Nichols,avilabrenda@@example.net,  01914766072  ,United States,2026.03.03,769.76
+C1087,Kathy Levy,brandywilliams@example.com,01624565060,Germany,9/2/2025,371.93
+C1188,Matthew Obrien,william66@example.net,(0172) 2698485,DE,16-May-26,432.32
+C1075,  heather jones  ,JESSICAFULLER@EXAMPLE.NET,  01527722170  ,EG,2025.10.30,545.32
+C1092,Jason Gutierrez,roberthampton@example.com,01578652785,United States,30-Mar-26,575.92
+C1182,Lisa Huffman,timothyfreeman@example.com,  01993588916  ,EGYPT,12/11/2024,190.57
+C1046,Janet Vega,jdurham@example.org,01482175946,Germany,3-Jan-25,602.48
+C1178,Brian Meyer,ROBERTROACH@EXAMPLE.NET,(0139) 3483564,U.K.,10/12/2025,746.32
+C1033,Vanessa Warren,tina34@example.org,0100-842-7109,egypt,9/15/2024,796.3
+C1169,Lee Hahn,rodney65@example.com,(0191) 0858994,germany,19-05-2024,309.47
+C1009,Cindy Anderson,esanchez@example.com,+20 170 106 5133,germany,12/3/2024,897.61
+C1123,Tami Holt,gibbsmichael@example.net,01909656101,U.S.A.,5/28/2025,360.38
+C1030,  kimberly webb  ,lpetersen@example.com,0179-965-0752,Egypt,4-Aug-24,747.27
+C1094,William Cardenas,kellyroberts@example.net,(0184) 8421993,Germany,11/11/2023,
+C1036,Brooke Ortiz,ocarter@example.com,+20 136 183 2421,United States,9/29/2025,595.73
+C1074,Doris Smith,john62@example.net,(0188) 0670654,uk,8/18/2025,424.48
+C1147,Ethan Owen,louis43@example.org,0127-756-1853,U.S.A.,16-Jun-26,6.4
+C1168,Deanna Rivas,mitchellpaul@example.org,01680072290,EG,3/9/2026,264.26
+C1175,Stephanie Sherman,andrewsmith@example.net,0189-421-0447,DE,2024.05.15,743.65
+C1045,Jessica Garcia,wallaceheather@example.org,01238692221,Egypt,6-Oct-23,200.86
+C1205,Kimberly Valdez,michaelwalker@example.net,+20 116 580 3928,EGYPT,28-10-2025,65.23
+C1174,Anthony Hayes,KATHLEENJACKSON@EXAMPLE.ORG,0166-760-0835,U.K.,3-Feb-25,332.51
+C1084,Brittany Hopkins,megan90@example.org,  01078447364  ,Germany,14-Nov-23,487.03
+C1185,Tracey Walsh,diamondbryant@example.com,(0199) 7571130,germany,18-09-2024,264.96
+C1116,Jeffrey Roberson,cassie99@example.com,01358662961,egypt,7/13/2026,333.97
+C1106,Emma Harper,JOEL28@EXAMPLE.ORG,(0168) 7056856,USA,11/12/2024,190.41
+C1156,Tiffany Myers,whitelucas@example.net,0135-521-5704,USA,15-04-2024,764.56
+C1007,David Bradley,millertodd@example.org,  01489638346  ,USA,2026.07.23,364.04
+C1077,Jasmine Beltran,xholt@example.net,(0128) 4511544,germany,4-Jun-24,303.31
+C1146,Thomas Merritt,xhaynes@example.com,01619906234,EGYPT,20-Jul-26,576.86
+C1081,Stephanie York,laurahicks at example.org,+20 189 578 2911,Germany,31-07-2026,893.07
+C1145,Kimberly Flynn,ADAMORTIZ@EXAMPLE.ORG,  01138367024  ,Egypt,2025.04.01,198.01
+C1055,Katherine Browning,LAMMARC@EXAMPLE.ORG,  01698478961  ,EGYPT,27-Oct-23,631.02
+C1166,Ann Alexander,wfigueroa@example.net,  01862890233  ,United Kingdom,2026.03.24,554.91
+C1024,George Orozco,taylorjesse@example.net,0187-603-6690,USA,1/31/2024,76.7
+C1013,Dean Santiago,john62@example.net,(0199) 1183842,uk,7/24/2025,105.12
+C1082,Zachary Higgins,khammond@example.org,  01528922680  ,U.K.,1-Jan-24,752.08
+C1207,Matthew Garcia,mary49@example.net,01846386557,United Kingdom,2025.05.02,789.25
+C1192,Kimberly Morrison,kellythompson@example.net,01648422940,egypt,2023.11.06,513.16
+C1034,John Peterson, kingmichelle@example.org ,01229413186,us,2/3/2026,165.53
+C1090,Elizabeth Cabrera,MARK16@EXAMPLE.NET,,Egypt,19-Jul-24,153.9
+C1164,Traci Garcia,hartcraig@example.com,01997024629,United Kingdom,3/24/2026,577.62
+C1128,Eric White,WILLIAMBARNES@EXAMPLE.ORG,(0182) 7422579,DE,5/7/2025,580.48
+C1091,Shelby Soto,pbaker@example.net,  01962309130  ,us,5/11/2025,615.21
+C1157,Michael Bell,LEBRANDON@EXAMPLE.COM,(0186) 1793271,DE,10/27/2025,546.56
+C1199,Brandy Myers,susan24@example.net,,EG,15-04-2026,464.36
+C1152,Kathryn Price,anthonyharper@example.org,01932133480,egypt,2026.04.24,116.41
+C1039,Brian Martin,ssteele@@example.net,0151-680-8760,EG,6/17/2026,470.33
+C1183,Danielle Reed,jhernandez@example.net,  01175354083  ,U.K.,2023.10.15,551.02
+C1205,Kimberly Valdez,MICHAELWALKER@EXAMPLE.NET,+20 116 580 3928,EGYPT,28-10-2025,65.23
+C1191,Nancy Hancock,yyoung@example.net,0180-043-9735,Germany,6/27/2024,423.88
+C1035,  rachel perez  ,chayes@example.com,0191-334-1232,United Kingdom,3/16/2026,347.37
+C1138,Danielle Burke,KIMBERLY04@EXAMPLE.ORG,0176-137-9180,Germany,6/3/2025,166.86
+C1051,Johnathan Davis,paulwatson@example.net,01796405377,us,18-09-2025,249.28
+C1208,Stacy Smith,scotthall@example.net,01913651777,us,7/22/2025,448.58
+C1075,  heather jones  ,JESSICAFULLER@EXAMPLE.NET,  01527722170  ,EG,2025.10.30,545.32
+C1203,Melissa Hernandez,lindsey62@example.org,  01577754781  ,United States,7/25/2024,681.78
+C1178,Brian Meyer,robertroach@example.net,(0139) 3483564,U.K.,10/12/2025,746.32
+C1151,Manuel Sanchez,victor87@example.org,(0138) 0657875,egypt,2023.11.21,
+C1163,Deanna Bartlett,millerangela@example.net,(0198) 6162299,DE,8-Aug-24,693.4
+C1129,Ian Smith,jamescruz@example.net,+20 172 190 3404,UK,2025.02.20,459.07
+C1066,  steven cooper  ,WAGNERGERALD@EXAMPLE.ORG,(0155) 4665905,United Kingdom,2025.09.30,165.6
+C1018,Matthew Ross,michelle45@example.net,01940196556,Germany,25-Feb-25,727.71
+C1011,Richard Gibson,uhorton at example.net,(0109) 8050097,egypt,2025.08.11,104.84
+C1065,Jesse Brown,chase19@example.net,  01935978207  ,United States,22-02-2025,666.05
+C1173,Kathryn Dillon,amoreno@example.org,01972521752,U.S.A.,3/28/2026,50.23
+C1134,Kathleen Morris,matthew92@example.net,01012770632,U.S.A.,3/8/2026,526.55
+C1052,  savannah garcia  ,amy50@example.com,0100-532-9318,EG,6/14/2024,510.13
+C1054,Anthony Harmon,REESETHOMAS@EXAMPLE.COM,0108-470-0766,United Kingdom,3/1/2025,704.2
+C1010,Jerry Henderson, steven17@example.net ,(0177) 3602606,DE,12/2/2023,349.37
+C1212,Linda Rich,davisdonna@example.net,+20 108 637 6599,us,30-03-2025,783.18
+C1201,Jennifer Kelley,torreskaitlin@example.net,01394312908,EG,8/27/2024,261.95
+C1187,Jason House,bartonshannon@example.net,0186-978-2922,United States,5/23/2025,
+C1078,Mitchell Jackson,cbell@example.net,01165820297,DE,3/27/2026,412.07
+C1148,John Phelps,MOOREGINA AT EXAMPLE.NET,+20 135 680 4420,EG,18-Sep-25,43.96
+C1102,Jennifer Velasquez,BETHWILLIAMS@EXAMPLE.COM,  01622656766  ,United States,22-Sep-25,411.01
+C1118,Jerry Peters, fgarcia@example.com ,  01618398262  ,Germany,15-04-2025,668.17
+C1020,Kristen Lee, lbyrd@example.net ,  01369957773  ,U.S.A.,1-May-25,228.58
+C1041,Ryan Wilson,hollanderic@example.net,+20 178 263 9821,DE,1/7/2024,555.89
+C1160,Rodney Weber,bgonzalez at example.org,(0167) 7418625,us,2/20/2024,730.41
+C1002,Thomas Miller,maria95@example.net,(0131) 6475255,EGYPT,14-Mar-24,309.52
+C1147,Ethan Owen,louis43@example.org,0127-756-1853,U.S.A.,16-Jun-26,6.4
+C1014,Shirley Suarez,justin78@example.net,0141-182-4493,Egypt,13-Jul-24,735.34
+C1112,Jonathan Brooks,bhopkins@example.org,0184-086-2118,Egypt,3/22/2025,650.15
+C1216,Kyle Davis,jeffrey19@example.org,01027703843,United Kingdom,19-10-2025,300.23
+C1089,Andrew Reeves,jstone@example.net,(0169) 4958887,DE,4/21/2026,557.63
+C1090,Elizabeth Cabrera,mark16@example.net,,Egypt,19-Jul-24,153.9
+C1188,Matthew Obrien,william66@example.net,(0172) 2698485,DE,16-May-26,432.32
+C1022,Mark Lee,psnyder at example.org,  01870831727  ,germany,5-Aug-25,260.3
+C1008,Marie Kim DDS,wrightcaleb@example.org,  01031051834  ,DE,22-May-25,132.87
+C1173,Kathryn Dillon,AMORENO@EXAMPLE.ORG,01972521752,U.S.A.,3/28/2026,50.23
+C1149,Sarah Hawkins,codygarcia@example.org,0151-994-1013,egypt,28-12-2023,44.68
+C1150,Jill Anderson,david70@example.org,01625324472,DE,25-05-2026,
+C1190,Jenny Smith,johnsondustin@example.net,(0104) 3805719,UK,10/18/2023,272.06
+C1157,Michael Bell,lebrandon@example.com,(0186) 1793271,DE,10/27/2025,546.56
+C1071,Jeffrey Potts,lisawilkerson@@example.org,,EGYPT,13-11-2024,160.56
+C1054,Anthony Harmon,reesethomas@example.com,0108-470-0766,United Kingdom,3/1/2025,704.2
+C1206,Christopher Knight,jillwebb@example.com,  01303856770  ,EGYPT,9/30/2023,894.17
+C1058,  courtney rodriguez  ,danny49@example.org,01445502296,UK,1/17/2026,584.55
+C1133,Jaime Jones,powellkara@example.net,(0101) 7518636,egypt,6/8/2026,300.07
+C1108,Tammy Boone,nicholsmaria@example.org,+20 137 354 0331,UK,6/6/2024,242.5
+C1095,Michael Schmidt,briangutierrez@example.net,0177-345-4019,Egypt,1/15/2025,671.93
+C1088,Chloe Tran,hughesshannon@example.net,01585239868,DE,6/18/2024,767.33
+C1019,Kayla Cruz,jonathanfletcher@example.org,0195-148-4656,Egypt,3/8/2025,365.35
+C1093,Megan Dillon, chelsea33@example.com ,01575844198,germany,4/19/2025,272.74
+C1181,Victor Nelson,evaughn at example.com,0116-979-7296,EGYPT,7/28/2025,399.73
+C1064,Lori Marshall,kmaldonado@example.net,(0177) 4490581,uk,7/13/2025,301.06
+C1083,Kelly Torres,marcusfletcher@example.com,  01424981829  ,USA,2026.06.20,696.54
+C1207,Matthew Garcia,mary49@example.net,01846386557,United Kingdom,2025.05.02,789.25
+C1060,Jeff Lawson,wnelson@example.net,+20 184 036 9003,germany,12/19/2023,245.21
+C1200,Sharon Wong,spencerangela@example.org,,germany,10/1/2023,672.5
+C1145,Kimberly Flynn,adamortiz@example.org,  01138367024  ,Egypt,2025.04.01,198.01
+C1047,Joyce Turner,gcastaneda@example.org,(0164) 0909743,Germany,7-Oct-24,407.81
+C1057,Brent Rodgers,angelawillis at example.net,  01494519832  ,USA,2025.04.23,766.01
+C1037,  ricky larson  ,scott74@example.net,(0119) 0659401,DE,10/31/2024,301.38
+C1125,Kelly Bailey,kimheather@example.com,  01238282586  ,UK,29-Oct-23,760.81
+C1023,Victoria Larson,usalazar@@example.net,+20 134 873 4714,USA,11/26/2024,663.48
+C1026,Sara Calhoun,meadowsbrittany@example.net,+20 146 537 5564,Germany,2023.09.15,414.22
+C1043,Cynthia Rowe,floresthomas@example.com,+20 195 171 8702,UK,13-10-2024,607.15
+C1184,Jamie Montoya,stevenslaurie@example.com,(0101) 6608801,United Kingdom,21-Nov-23,288.75
+C1101,Carmen Bond,nwilson@example.net,0128-679-0874,USA,17-May-25,818.9
+C1154,Brandon Hall II,nsmith@example.org,  01292185156  ,U.K.,1/16/2026,76.66
+C1159,Gary Mccann,uterry@example.net,01698720506,uk,30-03-2025,896.75
+C1186,Ronald Brandt,amy51@example.org,+20 193 316 3735,United States,4/25/2026,247.66
+C1119,Eric Snyder,jacksonjoshua@example.com,+20 199 371 2406,U.K.,2025.01.28,700.27
+C1213,Cesar Woods,reneemiller@example.net,(0198) 1806356,Germany,4/3/2026,634.87
+C1068,Jessica Cox,kyle35@example.com,0188-805-9296,Egypt,14-Mar-24,445.11
+C1128,Eric White,williambarnes@example.org,(0182) 7422579,DE,5/7/2025,580.48
+C1066,  steven cooper  ,wagnergerald@example.org,(0155) 4665905,United Kingdom,2025.09.30,165.6
+C1165,Melissa Williams,hannah07@example.com,  01713247546  ,U.S.A.,26-04-2026,149.96
+C1126,Crystal Sullivan,jacobsandoval@example.com,0103-341-9182,U.S.A.,17-09-2023,73.36
+C1219,Regina Frye,heather69 at example.com,  01714163356  ,USA,7/12/2025,457.63
+C1003,Derek Zuniga,lynchgeorge@example.net,01503056413,U.K.,5/11/2024,658.11
+C1097,Kimberly Snyder DVM,ZNELSON@EXAMPLE.ORG,(0149) 3296685,U.K.,13-Aug-24,162.2
+C1131,Angie Grimes,rowejoel@example.net,(0123) 3095849,uk,5/22/2025,140.02
+C1127,Craig Wilson,orose@example.com,+20 179 249 9125,United States,6/1/2025,136.07
+C1001,Jerry Ramirez,blakeerik at example.com,  01615594078  ,United States,8/23/2024,543.81
+C1004,Latoya Robbins,dianafoster@example.net,+20 149 696 5328,United Kingdom,12/31/2024,46.01
